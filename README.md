@@ -21,4 +21,4 @@ Game
 
 Instruction
 [en](./Detailed-instruction.md)
-[vi](./vietsub-instsruction.md)
+[vi](./vietsub-instruction.md)
