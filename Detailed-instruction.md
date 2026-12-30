@@ -17,15 +17,19 @@ All 8 pawns are pushed simultaneously to the 3rd rank, solving two critical prob
 
 • State-Space Explosion (15-Puzzle Mechanics): Standard Chess960 is restricted by two rules (opposite-colored Bishops and King placed between the two Rooks). Here, the King-between-Rooks constraint is completely abolished—the White King can stand anywhere. The empty 2nd rank acts as a transit corridor (buffer), allowing the White King, Queen, Rooks, and Bishops to slide past one another and permute freely.
 
+
 Mathematical Formulation of the Back-Rank State Space
 
 Given 16 available squares across Ranks 1 and 2 (8 light squares and 8 dark squares) for the 8 primary pieces:
 
-• Opposite-colored Bishops: \(8 \times 8 = 64\) valid placements.
+• Opposite-colored Bishops: 8 × 8 = 64 valid placements.
 
 • Remaining 6 pieces (1 King, 1 Queen, 2 identical Rooks, 2 identical Knights) across the remaining 14 squares:
-\(N_{\text{states}}=64\times \frac{14!}{8!\times 2!\times 2!}=64\times 540,540=34,594,560\text{\ unique\ valid\ positions}\)
-With over 34.5 million independent configurations confined strictly to the bottom two ranks, thousands of moves can be executed without ever repeating a board state.
+$$
+N_{\text{states}} = 64 \times \frac{14!}{8! \times 2! \times 2!} = 64 \times 540,540 = 34,594,560
+$$
+
+With over 34.5 million unique valid positions confined strictly to the bottom two ranks, thousands of moves can be executed without ever repeating a board state.
 
 3. Unidirectional "Sweep" Pawn Pushes & Pure Knight Promotions (=N) 🦄
 
