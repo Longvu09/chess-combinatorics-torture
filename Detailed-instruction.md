@@ -6,18 +6,23 @@ The test subject is Zach (Elo 1). To legally sustain a match for thousands of mo
 1. Operation "Scorched Earth" via Cavalry 🐎
 
 All heavy artillery (Queen, Rooks, Bishops) remains untouched on the back rank. Only the two Knights are deployed to clear the entire board of Black's pieces, leaving the Black King completely isolated before the Knights retreat to their starting squares (b1, g1).
+
 • Technical Objective: Preserve all 8 pawns intact on the 2nd rank as a finite supply of "oxygen tanks" to reset the 50-move counter later on.
 
 2. The 3rd-Rank Great Wall & Combinatorial Buffer (Breaking Chess960)
 
 All 8 pawns are pushed simultaneously to the 3rd rank, solving two critical problems at once:
+
 • Spatial Partitioning: A solid wall of 8 pawns on the 3rd rank controls every single square on the 4th rank. This splits the board into two independent zones, granting the Black King an unobstructed 32-square playground (ranks 5–8) to roam freely without risking accidental check or stalemate.
+
 • State-Space Explosion (15-Puzzle Mechanics): Standard Chess960 is restricted by two rules (opposite-colored Bishops and King placed between the two Rooks). Here, the King-between-Rooks constraint is completely abolished—the White King can stand anywhere. The empty 2nd rank acts as a transit corridor (buffer), allowing the White King, Queen, Rooks, and Bishops to slide past one another and permute freely.
 
 Mathematical Formulation of the Back-Rank State Space
 
 Given 16 available squares across Ranks 1 and 2 (8 light squares and 8 dark squares) for the 8 primary pieces:
+
 • Opposite-colored Bishops: \(8 \times 8 = 64\) valid placements.
+
 • Remaining 6 pieces (1 King, 1 Queen, 2 identical Rooks, 2 identical Knights) across the remaining 14 squares:
 \(N_{\text{states}}=64\times \frac{14!}{8!\times 2!\times 2!}=64\times 540,540=34,594,560\text{\ unique\ valid\ positions}\)
 With over 34.5 million independent configurations confined strictly to the bottom two ranks, thousands of moves can be executed without ever repeating a board state.
@@ -29,13 +34,17 @@ Every 49.5th move of back-rank shuffling, a single pawn is advanced to reset the
 Protocol A: Unidirectional Sweeping
 
 Pawns are pushed one by one from the 3rd rank all the way to the 8th rank in a single sweep direction (e.g., from the h-file to the a-file):
+
 • Resource Protection: A 1-Elo bot moves randomly. Pushing multiple pawns simultaneously leaves isolated pawns vulnerable to accidental capture, instantly wasting 5 reset cycles (~250 moves) and invalidating state calculations. Escorting one pawn at a time guarantees 100% cavalry protection.
+
 • Contiguous Space Expansion (Anti-Stalemate): Sweeping from one flank expands Black's territory as a single contiguous block rather than punching isolated holes across the board, preventing accidental geometric traps while keeping the remaining 3rd-rank wall intact.
 
 Protocol B: Mandatory Knight Promotion (=N)
 
 Upon reaching the 8th rank, pawns must promote to a Knight and immediately retreat to ranks 1–3:
+
 • Radius Suppression: Trapped along the bottom edge, a Knight's control radius shrinks from 8 squares down to 1–4 squares, never reaching the upper half of the board.
+
 • Line-of-Sight Shielding: As the 3rd-rank pawn wall opens up, the resulting Knights acts as physical blockers directly in front of the Queen, Rooks and Bishops —intercepting long-range orthogonal and diagonal rays that would otherwise cause an accidental stalemate. Meanwhile, the White King and identical Knights continue permuting locally to generate billions of additional move sequences.
 
 4. Empirical Post-Mortem (Two "Failed" Prototypes)
