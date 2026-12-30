@@ -55,9 +55,9 @@ Upon reaching the 8th rank, pawns must promote to a Knight and immediately retre
 4. Empirical Post-Mortem (Two "Failed" Prototypes)
 
 Attempt	Total Moves	Termination Cause	Root Cause Analysis
-Game 1 (14/11/2026)
-	1,437	Draw by Stalemate	A long-range ray slipped past the knight shield in the late phase, locking the Black King's escape squares.
-Game 2 (15/11/2026)
-	1,846	Draw by 50-Move Rule	Got too carried away shuffling knights on the back ranks and forgot 2 unpushed pawns on the a- and b-files, letting 50 moves slip by (~250 potential moves wasted). 💀
+
+Game 1 (14/11/2026): 1,437	Draw by Stalemate	A long-range ray slipped past the knight shield in the late phase, locking the Black King's escape squares.
+
+Game 2 (15/11/2026): 1,846	Draw by 50-Move Rule	Got too carried away shuffling knights on the back ranks and forgot 2 unpushed pawns on the a- and b-files, letting 50 moves slip by (~250 potential moves wasted). 💀
 
 --Next-Objective: Deploy the refined protocol to surpass 2,400+ moves by utilizing every single pawn push, culminating in a forced checkmate (#) on the exact 50th move of the final cycle.
