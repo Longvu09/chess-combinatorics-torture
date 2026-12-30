@@ -13,3 +13,12 @@ Why Zach: From a systems-engineering perspective, Zach is the ideal Random-Walk 
 
 • No Resignation Protocol: Unlike human opponents or high-Elo engines that resign once down material, Zach possesses the infinite, mindless patience required to endure a 1,800+ move mathematical prison. 🐧
 
+Reference:
+
+Game
+[Game 1:](./submarine-zero_vs_Zach_2026.11.15.pgn) 
+[Game 2:](./submarine-zero_vs_Zach_2026.11.14.pgn)
+
+Instruction
+[en](./Detailed-instruction.md)
+[vi](./vietsub-instsruction.md)
