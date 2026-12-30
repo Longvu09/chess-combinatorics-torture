@@ -1,4 +1,5 @@
 LÍ THUYẾT TỔ HỢP, ZACH, VÀ CHESS.COM TỪ CHỐI LƯU TRỮ 🐧
+
 Nếu ván cờ chiếu hết nhanh nhất lịch sử chỉ tốn đúng 2 nước (Fool's Mate – ngắn đến mức hệ thống của Chess.com từ chối lưu vì nhận định người chơi chưa kịp làm nóng máy), thì nghiên cứu này tiếp cận ở thái cực đối lập: Tối ưu hóa độ dài ván đấu đến mức máy chủ của Chess.com phải trả về đường dẫn lỗi (Link: .../undefined) vì vượt quá khả năng lưu trữ.
 Đối tượng thử nghiệm: bot Zach (Elo 1, thuật toán ngẫu nhiên, chuyên né thắng). Để duy trì ván đấu qua hàng nghìn nước đi hợp lệ mà không kích hoạt cơ chế xử hòa tự động của luật FIDE (Luật 50 nước không ăn quân/đẩy tốt, Luật lặp lại thế cờ 3 lần, luật hòa do hết nước đi hợp lệ), bàn cờ 64 ô đã được tái cấu trúc thành một bài toán tổ hợp hoán vị và hình học không gian khép kín:
 1. Chiến dịch "Vườn không nhà trống" bằng kỵ binh 🐎
