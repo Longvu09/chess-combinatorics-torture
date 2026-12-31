@@ -34,7 +34,7 @@ With over 34.5 million unique valid positions confined strictly to the bottom tw
 
 3. Unidirectional "Sweep" Pawn Pushes & Pure Knight Promotions (=N) 🦄
 
-Every 49.5th move of back-rank shuffling, a single pawn is advanced to reset the 50-move clock. Two strict protocols govern this phase:
+Every 49.5th full move of back-rank shuffling, a single pawn is advanced to reset the 50-move clock. Two strict protocols govern this phase:
 
 Protocol A: Unidirectional Sweeping
 
