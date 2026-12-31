@@ -27,7 +27,7 @@ Given 16 available squares across Ranks 1 and 2 (8 light squares and 8 dark squa
 • Remaining 6 pieces (1 King, 1 Queen, 2 identical Rooks, 2 identical Knights) across the remaining 14 squares:
 
 $$
-N_{\text{states}} = 64 \times \frac{14!}{8! \times 2! \times 2!} = 64 \times 540,540 = 34,594,560
+N_{\text{states}} = 64 \times \frac{14!}{8! \times 2! \times 2!} 
 $$
 
 With over 34.5 million unique valid positions confined strictly to the bottom two ranks, thousands of moves can be executed without ever repeating a board state.
